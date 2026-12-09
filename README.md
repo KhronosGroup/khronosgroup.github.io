@@ -48,8 +48,6 @@ Without `GH_TOKEN` the build uses the last fetched `data/repos.json`, or the com
 
 A repository is never listed when it is private, archived, disabled or empty, or when its name matches a pattern in `exclude_patterns` (`registry`, `.github`). Templates and forks are excluded unless named under `include` in `config/overrides.yml`.
 
-The "Public repositories" figure at the top of the page counts every public repository of the organization, including the excluded ones.
-
 New repositories appear at the next build. `config/groups.yml` assigns them to a standard by name or topic. A repository that matches no rule goes to "Other".
 
 ### Health tiers

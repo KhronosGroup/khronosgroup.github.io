@@ -64,24 +64,6 @@ SPDX-License-Identifier: Apache-2.0 OR MIT
         The same repositories in GitHub's own listing are on the
         <a class="link" href="{{ orgUrl }}">{{ site.org }} GitHub organization</a>.
       </p>
-      <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-4">
-        <div>
-          <dt class="muted text-sm">Public repositories</dt>
-          <dd class="text-2xl font-bold text-slate-900 tabular-nums dark:text-white">{{ site.stats.total }}</dd>
-        </div>
-        <div>
-          <dt class="muted text-sm">Active</dt>
-          <dd class="text-2xl font-bold text-slate-900 tabular-nums dark:text-white">{{ site.stats.active }}</dd>
-        </div>
-        <div>
-          <dt class="muted text-sm">Standards and projects</dt>
-          <dd class="text-2xl font-bold text-slate-900 tabular-nums dark:text-white">{{ site.groups | length }}</dd>
-        </div>
-        <div>
-          <dt class="muted text-sm">Stars</dt>
-          <dd class="text-2xl font-bold text-slate-900 tabular-nums dark:text-white">{{ site.stats.stars | compact }}</dd>
-        </div>
-      </dl>
       {% if site.sample %}
       <p class="mt-6 inline-block rounded border border-amber-400 bg-amber-50 px-3 py-1.5 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-200">
         Built from sample data. Set GH_TOKEN and run <code>npm run build</code> for current data.
